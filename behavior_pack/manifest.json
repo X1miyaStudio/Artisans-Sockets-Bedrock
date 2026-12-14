@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§dArtisan's Sockets §7(BP) §8| X1miyaStudio",
+    "description": "Permanent anvil gemstone socketing (Quartz, Amethyst, Diamond, Emerald, Lapis) for tools, weapons & armor. Zero experimental toggles.",
+    "uuid": "4e8a1c30-5d2b-4f91-a310-30a3c3d00001",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "4e8a1c30-5d2b-4f91-a310-30a3c3d00002",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "4e8a1c30-5d2b-4f91-a310-30a3c3d00003",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "4e8a1c30-5d2b-4f91-a310-30a3c3d00004",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}
