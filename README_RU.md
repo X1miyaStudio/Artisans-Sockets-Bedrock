@@ -9,12 +9,6 @@
 
 **Artisan's Sockets (Bedrock)** добавляет ванильную инкрустацию снаряжения самоцветами прямо на наковальне для **Minecraft Bedrock Edition `1.21.90+ / 26.x`** на стабильном **Script API 2.1.0** — **без экспериментальных функций!**
 
-[![RealisticNode — Скидка 10% по промокоду X1MIYA](https://x1miyastudio.github.io/assets/partners/realisticnode_837x80.png)](https://realisticnode.com/x1miya)
-
-*Партнёр по хостингу (партнёрская ссылка / Affiliate): получи **скидку 10%** на сервер Minecraft в **[RealisticNode](https://realisticnode.com/x1miya)** — перейди по ссылке и введи промокод **X1MIYA**!*
-
----
-
 ## Как работает ковка на наковальне
 
 1. Брось на любую **Наковальню** инструмент, оружие или часть брони.
